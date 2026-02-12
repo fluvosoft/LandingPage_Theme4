@@ -41,7 +41,7 @@ const FormField = forwardRef<HTMLInputElement, FormFieldProps>(({
   autoComplete
 }, ref) => {
   // Base input classes
-  const baseInputClasses = 'py-2 px-4 h-11 w-full text-gray-500 placeholder-gray-500 bg-gray-50 bg-opacity-40 border rounded-lg shadow-sm outline-none ring ring-transparent transition-colors duration-200';
+  const baseInputClasses = 'py-2.5 px-4 min-h-[44px] h-11 w-full text-base text-gray-500 placeholder-gray-500 bg-gray-50 bg-opacity-40 border rounded-lg shadow-sm outline-none ring ring-transparent transition-colors duration-200';
 
   // Error state classes
   const errorClasses = error

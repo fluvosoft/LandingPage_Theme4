@@ -1,7 +1,7 @@
 const FeaturesGridSection: React.FC = () => {
   return (
-    <section className="py-12 md:py-24">
-      <div className="container px-4 mx-auto">
+    <section id="features-grid" className="py-12 md:py-24">
+      <div className="container px-4 mx-auto max-w-5xl">
         <div>
           <div className="max-w-2xl mx-auto mb-24 text-center">
             <h1 className="font-heading tracking-tight text-4xl sm:text-5xl font-bold mb-4">Easily organize your files</h1>
@@ -10,48 +10,48 @@ const FeaturesGridSection: React.FC = () => {
           </div>
           <div className="flex flex-wrap -mx-4 -mb-16">
             <div className="w-full sm:w-1/2 lg:w-1/3 px-4 mb-16">
-              <div className="max-w-xs lg:px-4 mx-auto text-center">
-                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50">
+              <div className="max-w-xs lg:px-4 mx-auto text-center group/card">
+                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50 transition-all duration-300 group-hover/card:bg-yellowGreen-100 group-hover/card:scale-110">
                   <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M4.33301 23.4V8.6C4.33301 8.26863 4.60164 8 4.93301 8H22.6786C22.8792 8 23.0665 8.10026 23.1778 8.26718L28.1111 15.6672C28.2455 15.8687 28.2455 16.1313 28.1111 16.3328L23.1778 23.7328C23.0665 23.8997 22.8792 24 22.6786 24H4.93301C4.60164 24 4.33301 23.7314 4.33301 23.4Z" stroke="#041109" strokeWidth="1.5"></path>
                   </svg>
                 </div>
                 <div className="mt-3">
-                  <h5 className="text-xl font-bold mb-1">Auto-tagging</h5>
+                  <h5 className="text-xl font-bold mb-1 group-hover/card:text-yellowGreen-800 transition-colors">Auto-tagging</h5>
                   <p className="text-lg text-gray-500">We care for your well-being with dental and vision benefits.</p>
                 </div>
               </div>
             </div>
             <div className="w-full sm:w-1/2 lg:w-1/3 px-4 mb-16">
-              <div className="max-w-xs lg:px-4 mx-auto text-center">
-                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50">
+              <div className="max-w-xs lg:px-4 mx-auto text-center group/card">
+                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50 transition-all duration-300 group-hover/card:bg-yellowGreen-100 group-hover/card:scale-110">
                   <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M3 14.6667V5.93334C3 5.60197 3.26863 5.33334 3.6 5.33334H12.1114C12.2546 5.33334 12.3931 5.38458 12.5019 5.47779L16.8315 9.1889C16.9402 9.28211 17.0787 9.33334 17.222 9.33334H29.0667C29.398 9.33334 29.6667 9.60197 29.6667 9.93334V14.6667M3 14.6667V26.0667C3 26.398 3.26863 26.6667 3.6 26.6667H29.0667C29.398 26.6667 29.6667 26.398 29.6667 26.0667V14.6667M3 14.6667H29.6667" stroke="#041109" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
                   </svg>
                 </div>
                 <div className="mt-3">
-                  <h5 className="text-xl font-bold mb-1">Categorized by collections</h5>
+                  <h5 className="text-xl font-bold mb-1 group-hover/card:text-yellowGreen-800 transition-colors">Categorized by collections</h5>
                   <p className="text-lg text-gray-500">We care for your well-being with dental and vision benefits.</p>
                 </div>
               </div>
             </div>
             <div className="w-full sm:w-1/2 lg:w-1/3 px-4 mb-16">
-              <div className="max-w-xs lg:px-4 mx-auto text-center">
-                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50">
+              <div className="max-w-xs lg:px-4 mx-auto text-center group/card">
+                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50 transition-all duration-300 group-hover/card:bg-yellowGreen-100 group-hover/card:scale-110">
                   <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M19 15.9968C19 12.6745 15.9107 9.33334 12.1429 9.33334C11.6965 9.33334 10.2254 9.33335 9.85714 9.33335C6.07005 9.33335 3 12.3167 3 15.9968C3 19.1681 5.27964 21.8219 8.33333 22.4952C8.82341 22.6033 9.33342 22.6603 9.85714 22.6603" stroke="#041109" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
                     <path d="M13.666 15.9968C13.666 19.3191 16.7553 22.6603 20.5232 22.6603C20.9695 22.6603 22.4406 22.6603 22.8089 22.6603C26.596 22.6603 29.666 19.677 29.666 15.9968C29.666 12.8256 27.3864 10.1718 24.3327 9.49843C23.8426 9.39037 23.3326 9.33331 22.8089 9.33331" stroke="#041109" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
                   </svg>
                 </div>
                 <div className="mt-3">
-                  <h5 className="text-xl font-bold mb-1">Share links</h5>
+                  <h5 className="text-xl font-bold mb-1 group-hover/card:text-yellowGreen-800 transition-colors">Share links</h5>
                   <p className="text-lg text-gray-500">We care for your well-being with dental and vision benefits.</p>
                 </div>
               </div>
             </div>
             <div className="w-full sm:w-1/2 lg:w-1/3 px-4 mb-16">
-              <div className="max-w-xs lg:px-4 mx-auto text-center">
-                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50">
+              <div className="max-w-xs lg:px-4 mx-auto text-center group/card">
+                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50 transition-all duration-300 group-hover/card:bg-yellowGreen-100 group-hover/card:scale-110">
                   <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g clipPath="url(#clip0_3018_21098)">
                       <path d="M1.66602 26.6667V23C1.66602 19.134 4.80002 16 8.66601 16H13.3327C17.1987 16 20.3327 19.134 20.3327 23V26.6667" stroke="#041109" strokeWidth="1.5" strokeLinecap="round"></path>
@@ -62,28 +62,28 @@ const FeaturesGridSection: React.FC = () => {
                   </svg>
                 </div>
                 <div className="mt-3">
-                  <h5 className="text-xl font-bold mb-1">Invite team members</h5>
+                  <h5 className="text-xl font-bold mb-1 group-hover/card:text-yellowGreen-800 transition-colors">Invite team members</h5>
                   <p className="text-lg text-gray-500">We care for your well-being with dental and vision benefits.</p>
                 </div>
               </div>
             </div>
             <div className="w-full sm:w-1/2 lg:w-1/3 px-4 mb-16">
-              <div className="max-w-xs lg:px-4 mx-auto text-center">
-                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50">
+              <div className="max-w-xs lg:px-4 mx-auto text-center group/card">
+                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50 transition-all duration-300 group-hover/card:bg-yellowGreen-100 group-hover/card:scale-110">
                   <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M28.333 4.6V27.4C28.333 27.7314 28.0644 28 27.733 28H4.93301C4.60164 28 4.33301 27.7314 4.33301 27.4V4.6C4.33301 4.26863 4.60164 4 4.93301 4H27.733C28.0644 4 28.333 4.26863 28.333 4.6Z" stroke="#041109" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
                     <path d="M13.2307 11.1796C12.8307 10.9511 12.333 11.2399 12.333 11.7006V20.2994C12.333 20.7601 12.8307 21.0489 13.2307 20.8204L20.7547 16.5209C21.1578 16.2906 21.1578 15.7094 20.7547 15.4791L13.2307 11.1796Z" stroke="#041109" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
                   </svg>
                 </div>
                 <div className="mt-3">
-                  <h5 className="text-xl font-bold mb-1">Video live preview</h5>
+                  <h5 className="text-xl font-bold mb-1 group-hover/card:text-yellowGreen-800 transition-colors">Video live preview</h5>
                   <p className="text-lg text-gray-500">We care for your well-being with dental and vision benefits.</p>
                 </div>
               </div>
             </div>
             <div className="w-full sm:w-1/2 lg:w-1/3 px-4 mb-16">
-              <div className="max-w-xs lg:px-4 mx-auto text-center">
-                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50">
+              <div className="max-w-xs lg:px-4 mx-auto text-center group/card">
+                <div className="flex items-center justify-center w-16 h-16 mx-auto rounded-full bg-gray-50 transition-all duration-300 group-hover/card:bg-yellowGreen-100 group-hover/card:scale-110">
                   <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g clipPath="url(#clip0_3018_21112)">
                       <path d="M11 24L15 28L21.6667 21.3333" stroke="#041109" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path>
@@ -92,7 +92,7 @@ const FeaturesGridSection: React.FC = () => {
                   </svg>
                 </div>
                 <div className="mt-3">
-                  <h5 className="text-xl font-bold mb-1">100GB cloud storage</h5>
+                  <h5 className="text-xl font-bold mb-1 group-hover/card:text-yellowGreen-800 transition-colors">100GB cloud storage</h5>
                   <p className="text-lg text-gray-500">We care for your well-being with dental and vision benefits.</p>
                 </div>
               </div>

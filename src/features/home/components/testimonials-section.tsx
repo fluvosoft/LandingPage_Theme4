@@ -13,7 +13,7 @@ interface Testimonial {
 const TestimonialsSection: React.FC = () => {
   if (!testimonials) {
     return (
-      <section className="py-12 md:py-24">
+      <section id="testimonials" className="py-12 md:py-24">
         <div className="container px-4 mx-auto">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-2xl mx-auto mb-20 text-center">
@@ -30,7 +30,7 @@ const TestimonialsSection: React.FC = () => {
   }
 
   return (
-    <section className="py-12 md:py-24">
+    <section id="testimonials" className="py-12 md:py-24">
       <div className="container px-4 mx-auto">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mx-auto mb-20 text-center">
@@ -40,7 +40,7 @@ const TestimonialsSection: React.FC = () => {
           <div className="flex flex-wrap -mx-4">
             {(testimonials as Testimonial[]).map((testimonial, index) => (
               <div key={testimonial.id} className={`w-full lg:w-1/3 px-4 ${index < 2 ? 'mb-10 lg:mb-0' : ''}`}>
-                <div className="flex flex-col max-w-sm mx-auto lg:max-w-none items-start h-full p-8 border border-gray-100 rounded-xl shadow-4xl">
+                <div className="flex flex-col max-w-sm mx-auto lg:max-w-none items-start h-full p-8 border border-gray-100 rounded-xl shadow-sm transition-all duration-300 hover:border-yellowGreen-200 hover:shadow-lg hover:-translate-y-0.5">
                   <Image
                     className="block h-8 mb-8"
                     src={testimonial.logoSrc}

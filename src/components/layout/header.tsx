@@ -7,7 +7,7 @@ import type { Route } from 'next';
 import Image from "next/image";
 
 interface NavigationItem {
-  to: Route;
+  href: string;
   label: string;
 }
 
@@ -27,29 +27,28 @@ const Header = memo(() => {
     setMobileMenuOpen(false);
   }, []);
 
-  // Check if current route is active
-  const isActiveRoute = useCallback((path: string) => {
-    return pathname === path;
+  // Check if current route is active (pathname doesn't include hash)
+  const isActiveRoute = useCallback((href: string) => {
+    if (pathname === '/' && href === '/#hero') return true;
+    return pathname === href;
   }, [pathname]);
 
   // Route mapping for Next.js
   const getRouteByName = (name: string): Route => {
     const routes: Record<string, Route> = {
-      'home': '/' as Route,
-      'login': '/login' as Route,
-      'register': '/register' as Route
+      'home': '/' as Route
     };
     return routes[name] || ('/' as Route);
   };
 
-  // Navigation items
+  // Navigation items - Home page sections
   const getNavigationRoutes = (): NavigationItem[] => {
     return [
-      { to: '/' as Route, label: 'Home' },
-      { to: '/about' as Route, label: 'About' },
-      { to: '/pricing' as Route, label: 'Pricing' },
-      { to: '/blog' as Route, label: 'Blog' },
-      { to: '/contact' as Route, label: 'Contact' }
+      { href: '/#hero', label: 'Home' },
+      { href: '/#features', label: 'Features' },
+      { href: '/#how-it-works', label: 'How It Works' },
+      { href: '/#testimonials', label: 'Testimonials' },
+      { href: '/#cta', label: 'Get Started' }
     ];
   };
 
@@ -61,7 +60,7 @@ const Header = memo(() => {
         <div className="container mx-auto px-4">
           <div className="relative flex h-24 items-center">
             {/* Logo */}
-            <Link className="inline-block" href={getRouteByName('home')} aria-label="Frequencii - Home">
+            <Link className="inline-block transition-opacity hover:opacity-80 focus:outline-none focus:ring-2 focus:ring-yellowGreen-500 focus:ring-offset-2 rounded" href={getRouteByName('home')} aria-label="Frequencii - Home">
               <Image
                 className="h-10"
                 src="/images/brand.svg"
@@ -73,7 +72,7 @@ const Header = memo(() => {
 
             {/* Mobile menu button */}
             <button
-              className="lg:hidden flex items-center justify-center h-10 w-10 ml-auto bg-gradient-to-b from-cyanGreen-800 to-cyan-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyanGreen-500 focus:ring-offset-2"
+              className="lg:hidden flex items-center justify-center min-h-[44px] min-w-[44px] h-11 w-11 ml-auto bg-gradient-to-b from-cyanGreen-800 to-cyan-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyanGreen-500 focus:ring-offset-2"
               onClick={toggleMobileMenu}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-menu"
@@ -97,31 +96,16 @@ const Header = memo(() => {
             <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 hidden lg:flex items-center">
               {navigationItems.map((item, index) => (
                 <Link
-                  key={item.to}
-                  className={`inline-block hover:text-yellowGreen-700 ${index < navigationItems.length - 1 ? 'mr-10' : ''} font-medium transition duration-200 focus:outline-none focus:underline ${isActiveRoute(item.to) ? 'text-yellowGreen-700' : ''}`}
-                  href={item.to}
-                  aria-current={isActiveRoute(item.to) ? 'page' : undefined}
+                  key={item.href}
+                  className={`inline-block hover:text-yellowGreen-700 ${index < navigationItems.length - 1 ? 'mr-10' : ''} font-medium transition duration-200 focus:outline-none focus:underline ${isActiveRoute(item.href) ? 'text-yellowGreen-700' : ''}`}
+                  href={item.href as Route}
+                  aria-current={isActiveRoute(item.href) ? 'page' : undefined}
                 >
                   {item.label}
                 </Link>
               ))}
             </div>
 
-            {/* Desktop auth buttons */}
-            <div className="hidden lg:block ml-auto">
-              <Link
-                className="inline-flex items-center justify-center h-10 mr-4 px-4 text-center leading-loose text-sm text-gray-700 hover:text-yellowGreen-700 font-semibold transition duration-200 focus:outline-none focus:underline"
-                href={getRouteByName('login')}
-              >
-                Login
-              </Link>
-              <Link
-                className="inline-flex items-center justify-center h-10 px-4 text-center leading-loose text-sm text-gray-700 hover:text-yellowGreen-700 font-semibold border border-gray-200 hover:border-yellowGreen-600 shadow-sm hover:shadow-none rounded-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-yellowGreen-500 focus:ring-offset-2"
-                href={getRouteByName('register')}
-              >
-                Get Started
-              </Link>
-            </div>
           </div>
         </div>
 
@@ -180,12 +164,12 @@ const Header = memo(() => {
             <div className="py-12 mb-auto">
               <ul className="flex-col space-y-6" role="list">
                 {navigationItems.map((item) => (
-                  <li key={item.to}>
+                  <li key={item.href}>
                     <Link
-                      className={`inline-block text-lg font-medium transition duration-200 focus:outline-none focus:underline ${isActiveRoute(item.to) ? 'text-yellowGreen-700' : 'text-black hover:text-yellowGreen-700'}`}
-                      href={item.to}
+                      className={`inline-block text-lg font-medium transition duration-200 focus:outline-none focus:underline ${isActiveRoute(item.href) ? 'text-yellowGreen-700' : 'text-black hover:text-yellowGreen-700'}`}
+                      href={item.href as Route}
                       onClick={closeMobileMenu}
-                      aria-current={isActiveRoute(item.to) ? 'page' : undefined}
+                      aria-current={isActiveRoute(item.href) ? 'page' : undefined}
                     >
                       {item.label}
                     </Link>
@@ -194,23 +178,6 @@ const Header = memo(() => {
               </ul>
             </div>
 
-            {/* Auth buttons */}
-            <div className="space-y-4">
-              <Link
-                className="flex items-center justify-center h-10 px-4 text-center text-sm text-gray-700 font-semibold border border-gray-200 hover:bg-gray-100 shadow-sm rounded-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2"
-                href={getRouteByName('login')}
-                onClick={closeMobileMenu}
-              >
-                Login
-              </Link>
-              <Link
-                className="flex items-center justify-center h-10 px-4 text-center text-sm text-white font-semibold border border-yellowGreen-600 bg-yellowGreen-500 hover:bg-yellowGreen-600 rounded-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-yellowGreen-500 focus:ring-offset-2"
-                href={getRouteByName('register')}
-                onClick={closeMobileMenu}
-              >
-                Get Started
-              </Link>
-            </div>
           </nav>
         </div>
       </nav>

@@ -1,6 +1,6 @@
 const HowItWorksSection: React.FC = () => {
   return (
-    <section className="py-12 md:py-24">
+    <section id="how-it-works" className="py-12 md:py-24">
       <div className="container px-4 mx-auto">
         <div className="max-w-6xl mx-auto">
           <div className="max-w-4xl mb-24">
@@ -11,7 +11,7 @@ const HowItWorksSection: React.FC = () => {
           <div className="flex flex-wrap items-center">
             <div className="w-full md:w-1/3 md:pr-4 mb-4 md:mb-0">
               <div className="md:flex items-center">
-                <div className="w-full max-w-xs mx-auto md:max-w-none md:mr-4 p-px rounded-xl bg-gradient-to-br from-cyanGreen-800 to-cyan-800">
+                <div className="w-full max-w-xs mx-auto md:max-w-none md:mr-4 p-px rounded-xl bg-gradient-to-br from-cyanGreen-800 to-cyan-800 transition-all duration-300 hover:shadow-lg hover:shadow-cyanGreen-200/50">
                   <div className="p-4 rounded-xl bg-white">
                     <div className="flex-shrink-0 inline-flex w-10 h-10 mb-4 items-center justify-center font-bold bg-gray-100 border border-gray-200 rounded-full transition duration-200">1</div>
                     <p className="max-w-xs font-medium">Create an account by setting up your email and password.</p>
@@ -31,7 +31,7 @@ const HowItWorksSection: React.FC = () => {
             </div>
             <div className="w-full md:w-1/3 md:pr-4 mb-4 md:mb-0">
               <div className="md:flex items-center">
-                <div className="w-full max-w-xs mx-auto md:max-w-none md:mr-4 p-px rounded-xl border border-gray-200">
+                <div className="w-full max-w-xs mx-auto md:max-w-none md:mr-4 p-px rounded-xl border border-gray-200 transition-all duration-300 hover:border-yellowGreen-300 hover:shadow-md">
                   <div className="p-4 rounded-xl bg-white">
                     <div className="flex-shrink-0 inline-flex w-10 h-10 mb-4 items-center justify-center font-bold bg-gray-100 border border-gray-200 rounded-full transition duration-200">2</div>
                     <p className="max-w-xs font-medium text-gray-500">Browse through our intuitive interface to discover the features.</p>
@@ -50,7 +50,7 @@ const HowItWorksSection: React.FC = () => {
               </div>
             </div>
             <div className="w-full md:w-1/3 xl:pr-8">
-              <div className="w-full max-w-xs mx-auto md:max-w-none p-px rounded-xl border border-gray-200">
+              <div className="w-full max-w-xs mx-auto md:max-w-none p-px rounded-xl border border-gray-200 transition-all duration-300 hover:border-yellowGreen-300 hover:shadow-md">
                 <div className="p-4 rounded-xl bg-white">
                   <div className="flex-shrink-0 inline-flex w-10 h-10 mb-4 items-center justify-center font-bold bg-gray-100 border border-gray-200 rounded-full transition duration-200">3</div>
                   <p className="max-w-xs font-medium text-gray-500">Drag &amp; drop your assets, organize it into collections to keep it neat.</p>

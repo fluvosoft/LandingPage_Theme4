@@ -39,13 +39,7 @@ const PageContainer: React.FC<PageContainerProps> = ({
     } else {
       // Default title based on route
       const routeTitles: Record<string, string> = {
-        '/': 'Frequencii - Marketing Asset Management',
-        '/about': 'About - Frequencii',
-        '/pricing': 'Pricing - Frequencii',
-        '/blog': 'Blog - Frequencii',
-        '/contact': 'Contact - Frequencii',
-        '/login': 'Login - Frequencii',
-        '/register': 'Sign Up - Frequencii'
+        '/': 'Frequencii - Marketing Asset Management'
       };
 
       document.title = routeTitles[pathname] || 'Frequencii';
@@ -89,7 +83,7 @@ const PageContainer: React.FC<PageContainerProps> = ({
       {/* Skip to main content link for accessibility */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-yellowGreen-600 text-white px-4 py-2 rounded-lg z-50 focus:outline-none focus:ring-2 focus:ring-yellowGreen-500 focus:ring-offset-2"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 min-h-[44px] bg-yellowGreen-600 text-white px-5 py-2.5 rounded-lg z-50 focus:outline-none focus:ring-2 focus:ring-yellowGreen-500 focus:ring-offset-2 inline-flex items-center"
       >
         Skip to main content
       </a>

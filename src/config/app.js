@@ -9,9 +9,9 @@ export const appConfig = {
 
   // Social media links
   social: {
-    twitter: 'https://twitter.com/frequencii',
-    linkedin: 'https://linkedin.com/company/frequencii',
-    github: 'https://github.com/frequencii',
+    twitter: 'https://www.meshprojukti.cloud/',
+    linkedin: 'https://www.meshprojukti.cloud/',
+    github: 'https://www.meshprojukti.cloud/',
   },
 
   // Contact information
@@ -20,18 +20,12 @@ export const appConfig = {
     phone: '1-800-FREQ-APP',
   },
 
-  // Navigation items
+  // Navigation items - Home only
   navigation: {
     main: [
-      { name: 'About', href: '/about' },
-      { name: 'Pricing', href: '/pricing' },
-      { name: 'Blog', href: '/blog' },
-      { name: 'Contact', href: '/contact' },
+      { name: 'Home', href: '/' },
     ],
-    auth: [
-      { name: 'Login', href: '/login' },
-      { name: 'Get Started', href: '/register' },
-    ],
+    auth: [],
   },
 
   // Branding

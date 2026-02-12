@@ -1,6 +1,7 @@
 [
-  { "to": "/about", "label": "About" },
-  { "to": "/pricing", "label": "Pricing" },
-  { "to": "/blog", "label": "Blog" },
-  { "to": "/contact", "label": "Contact" }
+  {"href":"/#hero","label":"Home"},
+  {"href":"/#features","label":"Features"},
+  {"href":"/#how-it-works","label":"How It Works"},
+  {"href":"/#testimonials","label":"Testimonials"},
+  {"href":"/#cta","label":"Get Started"}
 ]

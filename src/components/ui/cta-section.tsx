@@ -18,14 +18,14 @@ interface CTASectionProps {
 const CTASection: React.FC<CTASectionProps> = ({
   badge = 'Become A Frontend Developer',
   title = 'Want to learn how to build templates like this one?',
-  buttonText = 'Visit www.pixelrocket.store',
-  buttonUrl = 'https://www.pixelrocket.store',
+  buttonText = 'Visit Lumiro',
+  buttonUrl = 'https://www.meshprojukti.cloud/',
   showArrow = true,
   className = '',
   backgroundImagePath = '/images'
 }) => {
   return (
-    <section className={`py-12 md:py-24 ${className}`}>
+    <section id="cta" className={`py-12 md:py-24 ${className}`}>
       <div className="container px-4 mx-auto">
         <div className="relative pb-16 border-b border-yellowGreen-400 overflow-hidden">
           {/* Background Images */}
@@ -59,7 +59,7 @@ const CTASection: React.FC<CTASectionProps> = ({
             </h2>
 
             <a
-              className="group relative flex xs:inline-flex items-center justify-center px-5 h-12 font-bold text-sm text-white bg-gradient-to-br from-cyanGreen-800 to-cyan-800 rounded-lg transition-all duration-300 hover:from-cyanGreen-900 hover:to-cyan-900 focus:outline-none focus:ring-4 focus:ring-cyanGreen-500"
+              className="group relative flex xs:inline-flex items-center justify-center min-h-[48px] h-12 px-8 py-3 font-bold text-base text-white bg-gradient-to-br from-cyanGreen-800 to-cyan-800 rounded-lg transition-all duration-300 hover:from-cyanGreen-900 hover:to-cyan-900 hover:scale-105 active:scale-[0.98] focus:outline-none focus:ring-4 focus:ring-cyanGreen-500 focus:ring-offset-2"
               href={buttonUrl}
               aria-label={`${buttonText} - Opens in new tab`}
               target="_blank"

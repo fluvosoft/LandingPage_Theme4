@@ -2,8 +2,8 @@ import Image from 'next/image';
 
 const FeatureHighlightSection: React.FC = () => {
   return (
-    <section className="relative py-12 md:py-24">
-      <div className="container px-4 mx-auto">
+    <section id="features" className="relative py-12 md:py-24">
+      <div className="container px-4 mx-auto max-w-5xl">
         <div className="flex flex-wrap -mx-4">
           <div className="w-full md:w-1/2 lg:w-5/12 px-4 mb-20 lg:mb-0">
             <div className="max-w-xs mb-10">
@@ -61,7 +61,7 @@ const FeatureHighlightSection: React.FC = () => {
                 </li>
               </ul>
             </div>
-            <a className="xs:flex-shrink-0 group relative w-full xs:w-auto h-12 flex xs:inline-flex items-center justify-center px-5 font-bold text-gray-700 bg-white border border-gray-200 hover:border-yellowGreen-600 shadow-md hover:shadow-none rounded-lg transition-all duration-300 focus:outline-none" href="#">
+            <a className="xs:flex-shrink-0 group relative w-full xs:w-auto min-h-[48px] h-12 flex xs:inline-flex items-center justify-center px-8 py-3 font-bold text-base text-gray-700 bg-white border border-gray-200 hover:border-yellowGreen-600 hover:bg-yellowGreen-50/50 shadow-md hover:shadow-lg rounded-lg transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellowGreen-500 focus:ring-offset-2" href="#features-grid">
               <div className="absolute top-0 left-0 w-full h-full rounded-lg ring ring-gray-100 animate-pulse group-hover:ring-0 transition duration-300"></div>
               <span className="mr-2">Learn more</span>
               <span className="transform group-hover:translate-x-1 transition duration-300">

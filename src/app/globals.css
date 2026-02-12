@@ -173,6 +173,33 @@
   --bg-gradient-radial-dark-green: radial-gradient(446.50% 301.92% at 50.09% 3.49%, #052410 13.21%, #75A274 27.92%, #A0CAAC 34.17%);
 }
 
+/* Smooth scroll for anchor navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Improved focus visibility for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-yellowGreen-500);
+  outline-offset: 2px;
+}
+
+/* Better typography readability */
+.prose-improved {
+  line-height: 1.7;
+}
+
+/* Section scroll padding for fixed headers */
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
 /* Custom breakpoint - xs */
 @media (min-width: 480px) {
   .xs\:inline-flex {
